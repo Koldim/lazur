@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>LAZUR использует микрофон для транскрипции вашей речи на созвонах.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>LAZUR записывает системный звук звонка (собеседник), не меняя устройство вывода. AirPods и динамики работают как обычно.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>LAZUR захватывает экран для распознавания текста и кода на созвоне.</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.2</string>
+</dict>
+</plist>

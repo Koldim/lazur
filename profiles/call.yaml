@@ -1,0 +1,11 @@
+name: call
+label: Созвон
+description: Помощник для обычных созвонов и встреч
+prompt_file: prompts/call.md
+generate_instruction: |
+  Кратко перескажи последний фрагмент обсуждения — связным текстом, как будто пересказываешь коллеге, без нумерованных списков.
+  Если есть вопрос собеседника про код и блок SCREEN — ответь по коду из SCREEN.
+  Только по-русски.
+temperature: 0.2
+auto_generate: false
+question_detection: false

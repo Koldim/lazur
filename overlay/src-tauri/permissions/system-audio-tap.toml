@@ -1,0 +1,8 @@
+[[permission]]
+identifier = "allow-system-audio-tap"
+description = "Allows Core Audio system audio tap for the other party on a call."
+commands.allow = [
+  "system_audio_tap_available",
+  "start_system_audio_tap",
+  "stop_system_audio_tap",
+]

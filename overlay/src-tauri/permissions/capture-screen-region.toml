@@ -1,0 +1,14 @@
+[[permission]]
+identifier = "allow-capture-screen-region"
+description = "Allows in-process screen region capture."
+commands.allow = [
+  "capture_screen_region",
+  "capture_screen_rect",
+  "show_capture_overlay",
+  "finish_capture",
+  "cancel_capture",
+  "process_capture_rect",
+  "capture_interactive",
+  "start_region_capture",
+  "get_region_capture_context",
+]

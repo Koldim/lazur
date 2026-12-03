@@ -1,0 +1,15 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+websockets>=13.0
+httpx>=0.27.0
+pyyaml>=6.0.2
+python-dotenv>=1.0.1
+sounddevice>=0.5.1
+numpy>=1.26.0
+torch>=2.4.0
+torchaudio>=2.4.0
+silero-vad>=5.1.2
+mlx-whisper>=0.4.0
+openai>=1.50.0
+mss>=9.0.0
+ocrmac>=0.1.6

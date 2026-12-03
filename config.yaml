@@ -1,0 +1,50 @@
+llm:
+  model: batiai/qwen3.6-35b:iq4
+  base_url: http://localhost:11434
+  num_ctx: 65536
+  num_predict: 768
+  num_predict_code: 8192
+  temperature: 0.3
+  think: false
+  keep_alive: -1
+
+stt:
+  engine: mlx-whisper
+  model: large-v3-turbo
+  language: auto
+
+audio:
+  sample_rate: 48000
+  channels: 2
+  vad_silence_ms: 500
+  min_speech_ms: 300
+  max_speech_ms: 15000
+  system_device: null   # auto-detect BlackHole
+  mic_device: null      # auto-detect built-in mic
+  system_gain: 2.5
+  them_vad_threshold: 0.002
+  you_vad_threshold: 0.005
+  system_source: tap      # tap (macOS 14.2+) | blackhole
+
+overlay:
+  width: 400
+  height: 600
+  opacity: 0.85
+  position: top-right
+  stealth: true
+
+triggers:
+  auto_generate: true
+  auto_delay_ms: 1500
+  auto_monologue_delay_ms: 3500
+  auto_them_monologue_delay_ms: 5000
+  auto_screen_delay_ms: 2000
+  question_detection: true
+  auto_screen_capture: false   # только ручной ⎘; без авто-оверлея
+
+vision:
+  model: null   # e.g. llava:13b or qwen2.5vl — optional, for screenshots
+
+server:
+  host: 127.0.0.1
+  port: 8765

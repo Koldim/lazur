@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.log
+.DS_Store
+.signing/
+backups/
+context/profile.md
+context/*.local.md
+overlay/node_modules/
+overlay/dist/
+overlay/src-tauri/target/
+overlay/src-tauri/gen/
